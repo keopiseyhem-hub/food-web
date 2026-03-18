@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login</title>
+</head>
+<body>
+    <ul type="none"> 
+ <form action="index.html" method="get">
+ <li><label for="name">Name</label> 
+ <input type="text" name="name" id="name" placeholder="Enter Your Name" required><br><br></li>
+
+ <li><label for="password">password</label>
+ <input type="password" name="password" id="password" placeholder="Enter Your password" required><br><br></li>
+
+ <li><label for="DOB">Date Of Birth</label>
+ <input type="date" name="DOB" id="DOB" required ><br><br></li>
+
+ <li><label for="age">Age</label>
+ <input type="number" name="age" id="age" min="1" max="100"><br><br></li>
+
+ <li><label for="job">Job</label>
+ <input type="text" name="job" id="job" value="Student"><br><br></li>
+
+ <li><label >Gender</label> <br>
+ <input type="radio" name="Gender" id="Male" required> <label for="Male">Male</label> <br> 
+ <input type="radio" name="Gender" id="Female" required > <label for="Female">Female</label> <br>
+ <input type="radio" name="Gender" id="Others" required> <label for="Others">Others</label><br><br></li>
+
+ <li><label for="file">Choose File</label><br><br>
+ <input type="file" name="file" id="file"><br><br></li>
+
+ <li><label for="Place">Place Of Birth</label><br><br>
+ <select name="Place" id="Place">
+    <option value="Battambang">Battambang</option>
+    <option value="Siem Reap">Siem Reap</option>
+    <option value="Kom Pot">Kom Pot</option>
+    <option value="Keb">Keb</option>
+    <option value="Takev">Takev</option>
+    <option value="Rtanakiri">Rtanakiri</option>
+    <option value="MondolKiri">MondolKiri</option>
+
+ </select><br><br></li>
+
+ <li><label for="color">Change color</label>
+ <input type="color" name="color" id="color"  ><label for="color"></label> <br></li>
+ <script>
+    const colorpicker= document.getElementById('color');
+    colorpicker.addEventListener('input',function() {document.body.style.backgroundColor=colorpicker.value;} )
+ </script>
+
+ <br><br>
+ <li><button type="submit" style="width:150px; height: 35px; color:black; background-color: burlywood;">Login</button> 
+ <button type="reset" style="width:90px; height: 35px; color:black; background-color: burlywood;">Reset Form</button></li>
+ 
+ </form> 
+ </ul>
+</body>
+</html>
